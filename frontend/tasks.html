@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager - Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <h2>Your Tasks</h2>
+
+        <!-- Task Creation -->
+        <div>
+            <h3>Create Task</h3>
+            <input type="text" id="task-title" placeholder="Title">
+            <input type="text" id="task-desc" placeholder="Description">
+            <input type="date" id="task-due">
+            <select id="task-priority">
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+            <button onclick="createTask()">Add Task</button>
+        </div>
+
+        <!-- Task List -->
+        <div>
+            <h3>Tasks</h3>
+            <div id="task-list"></div>
+        </div>
+
+        <!-- Pagination -->
+        <div>
+            <button onclick="prevPage()">Previous</button>
+            <button onclick="nextPage()">Next</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
